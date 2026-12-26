@@ -8,7 +8,7 @@
 
 - 電腦與手機瀏覽器：[線上會議室展示](https://pengqi-ai-office-demo.starufo0931.workers.dev/)。
 - [申請 30 天公開試用](https://pengqi-ai-office-demo.starufo0931.workers.dev/trial)：一般網友、學生、研究者及各行業都可申請，公司非必填。審議約 3 個工作日，試用從正式核准起算。
-- Android：[下載公開 Beta APK](https://github.com/pengqi-tech/ai-office-release/releases/latest)。適用 Android 8.0（API 26）以上。Android APP 為網頁入口，電腦使用者不必安裝 APP。
+- Android：[下載公開 Beta APK](https://github.com/pengqi-tech/ai-office-release/releases)。適用 Android 8.0（API 26）以上。Android APP 為網頁入口，電腦使用者不必安裝 APP。
 - 離線展示：解壓縮發行 ZIP，開啟 demo/index.html。展示議題與答覆均為合成範例，並非實際模型推論。
 
 ## 本版狀態
